@@ -12,7 +12,7 @@
     "@libsql/client": "^0.15.10",
     "drizzle-orm": "^0.44.3",
     "hono": "^4.8.5",
-    "vite": "^7.0.5",
+    "vite": "^7.0.8",
     "zod": "^4.0.5"
   },
   "devDependencies": {
